@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lemma and Overleaf · A guide for authors</title><link rel="icon" href="lemma.png">
+<style>
+*{box-sizing:border-box}
+body{background:#faf9f4;color:#132f31;margin:0;font:18px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,nav{width:min(91%,1080px);margin:auto}
+header{border-bottom:1px solid #ccd9cf}
+nav,nav a:first-child{display:flex;align-items:center;gap:12px}
+nav{justify-content:space-between;padding:16px 0}
+nav a:first-child{font:bold 31px Baskerville,Georgia,serif;text-decoration:none;color:inherit}
+a{color:#00665b;text-underline-offset:4px}
+h1,h2,h3{font-family:Baskerville,"Iowan Old Style",Georgia,serif;line-height:1.08;font-weight:500}
+h1{font-size:clamp(44px,6vw,76px);letter-spacing:-.035em;margin:14px 0}
+h2{font-size:clamp(32px,4vw,46px);margin:40px 0 12px}
+h3{font-size:26px;margin:0}
+.intro{font-size:21px;max-width:750px}
+.kicker{margin:48px 0 12px;color:#265a50;letter-spacing:.16em;font-size:14px;font-weight:650}
+input{width:100%;font:inherit;padding:13px 17px;border-radius:10px;border:1px solid #89a79a;background:#fff;color:inherit}
+a:focus-visible,input:focus-visible{outline:3px solid #bb682f;outline-offset:3px}
+article{display:grid;gap:20px;grid-template-columns:1fr 1.45fr 1.55fr;padding:23px 0;border-top:1px solid #bdcec3}
+article[hidden],section[hidden]{display:none}
+article p{margin:0;overflow-wrap:anywhere}
+b{display:block;font-size:15px;color:#116052;margin-bottom:7px}
+footer{padding:22px 0 62px;border-top:1px solid #bdcec3}
+#counter,footer{color:#415d57;font-size:16px}
+@media(max-width:760px){article{display:block}article p{margin:12px 0}b{margin:0}.intro{font-size:19px}}
+@media print{nav,input,label,#counter{display:none}article{break-inside:avoid}body{font-size:12pt}}
+</style></head><body><header><nav><a href="index.html"><img width="44" height="44" alt="" src="lemma.png">Lemma</a><a href="guide.html#review">Review tutorial</a></nav></header>
+<main><p class="kicker">LEMMA 2.0 &nbsp; / &nbsp; GUIDE FOR AUTHORS</p>
+<h1>Lemma and Overleaf</h1><p class="intro">Write on your Mac with local files. Keep an Overleaf project when everyone needs to edit the same paper at once. Decide with your coauthors which copy is the master before you start.</p>
+<p><a href="guide.html#handoff">Move a paper from Overleaf</a> &nbsp; · &nbsp; <a href="guide.html#review">Compare two drafts</a></p>
+<label for="find">Find a workflow</label><input type="search" id="find" placeholder="Try bibliography, Git or comments">
+<p role="status" id="counter">36 workflows</p><section><h2>Papers and files</h2><article><h3>Local work</h3><p><b>In Lemma</b>UTF-8 .tex files, offline samples, PDF export, save and print</p><p><b>What to plan for</b>Browser access from any device requires a separate service</p></article>
+<article><h3>Creating a project</h3><p><b>In Lemma</b>Templates, blank source, sample multi-file project</p><p><b>What to plan for</b>No online project dashboard</p></article>
+<article><h3>Project organization</h3><p><b>In Lemma</b>Finder folders, normal files, backups and tags</p><p><b>What to plan for</b>Finder manages moves, archives, duplicates and tags</p></article>
+<article><h3>Opening a ZIP</h3><p><b>In Lemma</b>Expand in Finder, open the main .tex or chapter</p><p><b>What to plan for</b>No automatic cloud import</p></article>
+<article><h3>Exporting a project</h3><p><b>In Lemma</b>Review a list of staged files and save a ZIP</p><p><b>What to plan for</b>Manually check dynamic dependencies and hidden files. ZIP excludes discussion posts by default</p></article>
+<article><h3>Adding files and URLs</h3><p><b>In Lemma</b>Save figures and dependencies next to the .tex file</p><p><b>What to plan for</b>No cross-project linked files, URL refresh or remote imports</p></article>
+</section><section><h2>Writing mathematics</h2><article><h3>Code editing</h3><p><b>In Lemma</b>Syntax coloring, indentation, snippets, find and replace, TeXShop command completion</p><p><b>What to plan for</b>No general purpose visual editor, Markdown workflow or full Vim/Emacs mode</p></article>
+<article><h3>Figures</h3><p><b>In Lemma</b>Choose a PNG, JPEG or PDF and insert a figure template</p><p><b>What to plan for</b>Resize, placement, reference and caption adjustments use LaTeX</p></article>
+<article><h3>Tables</h3><p><b>In Lemma</b>Paste tab-separated cells with LaTeX escaping</p><p><b>What to plan for</b>No visual table designer or image-to-table model</p></article>
+<article><h3>Mathematical symbols</h3><p><b>In Lemma</b>Search 133 commands across five groups and insert into math</p><p><b>What to plan for</b>No guarantee of every symbol or package</p></article>
+<article><h3>Word count</h3><p><b>In Lemma</b>Estimated current file or selection, filtering common commands and math</p><p><b>What to plan for</b>No exact TeXcount totals across all included files</p></article>
+<article><h3>Accessible PDF</h3><p><b>In Lemma</b>Standard LaTeX preamble and installed packages</p><p><b>What to plan for</b>Author must configure and validate PDF tagging</p></article>
+</section><section><h2>Finding your place</h2><article><h3>Search</h3><p><b>In Lemma</b>Find and replace in current source, search indexed project text, search PDF</p><p><b>What to plan for</b>Project search requires a current build and shows up to 500 lines. No bulk replace across files</p></article>
+<article><h3>Navigation</h3><p><b>In Lemma</b>Paper Navigator, tags, goto line, labels, citations, local commands and issues</p><p><b>What to plan for</b>The scan handles common syntax. It cannot expand arbitrary macros</p></article>
+<article><h3>PDF navigation</h3><p><b>In Lemma</b>Zoom, continuous, single, two pages, split or separate, forward and reverse SyncTeX</p><p><b>What to plan for</b>Structural and macro-heavy lines may have approximate or missing mappings</p></article>
+</section><section><h2>Typesetting and references</h2><article><h3>Compilers</h3><p><b>In Lemma</b>Tectonic bundle, pdfLaTeX, XeLaTeX, LuaLaTeX, latexmk modes using installed tools</p><p><b>What to plan for</b>No hosted per-project TeX Live release selector. Fonts and installed packages can differ</p></article>
+<article><h3>Complex projects</h3><p><b>In Lemma</b>Root directives, sidecars, chapters, local styles, figures, index and bibliography</p><p><b>What to plan for</b>Built-in latexmk ignores rc scripts. Review any custom engine before running</p></article>
+<article><h3>Builds</h3><p><b>In Lemma</b>Manual, Auto, Refresh and Stop, fresh temporary outputs, console and warnings</p><p><b>What to plan for</b>No remote compilation queue. Custom toolchains may require TeXShop</p></article>
+<article><h3>Generated files</h3><p><b>In Lemma</b>PDF export and build log</p><p><b>What to plan for</b>No complete generated-file browser or all-output download</p></article>
+<article><h3>Troubleshooting</h3><p><b>In Lemma</b>Final-log warnings, missing and duplicate references, conflict marker check on scanned sources</p><p><b>What to plan for</b>No hosted Code Check, managed support, arXiv submission guarantee or automatic project repair</p></article>
+<article><h3>Citation insertion</h3><p><b>In Lemma</b>Local .bib search, Crossref search, DOI details, reviewed BibTeX append, BibTeX and Biber</p><p><b>What to plan for</b>No Dimensions missing-reference verification or managed team library</p></article>
+<article><h3>Reference managers</h3><p><b>In Lemma</b>Use .bib exports from a reference manager</p><p><b>What to plan for</b>No automatic synchronization with Zotero, Mendeley or ReadCube</p></article>
+</section><section><h2>Working with coauthors</h2><article><h3>Versions</h3><p><b>In Lemma</b>Name local source versions and compare them with the open file</p><p><b>What to plan for</b>Named versions are per path. They do not provide an automatic timeline of the project or recover deleted figures</p></article>
+<article><h3>Comparing drafts</h3><p><b>In Lemma</b>See changed line groups and apply selected ones in a single undo step</p><p><b>What to plan for</b>Separate drafts are compared as two versions. No automatic three-way merge</p></article>
+<article><h3><a href="https://docs.overleaf.com/collaborating/track-changes">Track Changes</a></h3><p><b>In Lemma</b>Propose a replacement, review it and choose edits</p><p><b>What to plan for</b>No live, per-author record of every keystroke or enforced reviewer role</p></article>
+<article><h3><a href="https://docs.overleaf.com/collaborating/commenting">Comments</a></h3><p><b>In Lemma</b>File or passage comments, replies, resolve and reopen in a dedicated folder</p><p><b>What to plan for</b>Same filename and shared folder required. Refresh to see new posts. Names are self-reported. No mentions, verified identities or notifications</p></article>
+<article><h3><a href="https://docs.overleaf.com/collaborating/sharing-a-project">Sharing</a></h3><p><b>In Lemma</b>ZIP, PDF or an existing shared folder for discussions</p><p><b>What to plan for</b>No Lemma cloud invitations, public links, reviewer permissions, ownership transfer or request-access queue</p></article>
+<article><h3>Simultaneous editing</h3><p><b>In Lemma</b>Remember a browser link to an existing Overleaf project</p><p><b>What to plan for</b>Overleaf handles live cursors and merging. The local copy stays separate</p></article>
+</section><section><h2>Integrations and publication</h2><article><h3><a href="https://docs.overleaf.com/integrations-and-add-ons/git-integration-and-github-synchronization/git-integration">Git</a></h3><p><b>In Lemma</b>Use Compare with Git Revision to browse up to 60 recent commits for the current path in a trusted local repository</p><p><b>What to plan for</b>No clone, push, pull, remote credentials, branch management or GitHub sync. Use a Git client</p></article>
+<article><h3>Cloud storage</h3><p><b>In Lemma</b>Files can reside in a folder already synchronized by macOS or another client</p><p><b>What to plan for</b>No Dropbox or Google Drive API integration. Avoid editing the same synchronized file simultaneously</p></article>
+<article><h3>AI and voice</h3><p><b>In Lemma</b>On-device transcription and commands on supported Macs, reviewed math, correction memory, optional provider requests</p><p><b>What to plan for</b>No managed Overleaf AI allowance, Grammarly, assistant with full workspace context or MCP integration</p></article>
+<article><h3>Technical computing</h3><p><b>In Lemma</b>Custom trusted engines</p><p><b>What to plan for</b>No built-in R knitr runtime</p></article>
+<article><h3>Templates and publication</h3><p><b>In Lemma</b>Local templates, third-party class files and PDF/ZIP export</p><p><b>What to plan for</b>No hosted template marketplace, journal submission integrations or publisher portal</p></article>
+</section><section><h2>University services</h2><article><h3>Accounts and security</h3><p><b>In Lemma</b>Uses macOS accounts, permissions and Keychain</p><p><b>What to plan for</b>No Lemma cloud account, organization identity, institutional SSO or account recovery</p></article>
+<article><h3><a href="https://docs.overleaf.com/commons">Commons and Groups</a></h3><p><b>In Lemma</b>No institutional service</p><p><b>What to plan for</b>No subscription administration, managed workspaces, analytics, audit logs, custom portal or automatic user provisioning</p></article>
+<article><h3><a href="https://docs.overleaf.com/on-premises">On-premises</a></h3><p><b>In Lemma</b>Local compilation on a Mac</p><p><b>What to plan for</b>No organization server, hosted backups, service administration, migrations or SLA</p></article>
+</section>
+<footer><p>Based on the <a href="https://www.overleaf.com/user/subscription/plans">Overleaf plans</a> and official documentation for <a href="https://docs.overleaf.com/writing-and-editing">editing</a>, <a href="https://docs.overleaf.com/managing-projects-and-files">files</a>, <a href="https://docs.overleaf.com/collaborating">collaboration</a>, <a href="https://docs.overleaf.com/integrations-and-add-ons">integrations</a> and <a href="https://docs.overleaf.com/commons">campus accounts</a>. Features vary by plan. Lemma is an independent Mac app.</p><a href="index.html">Return to Lemma for Mac</a></footer></main>
+<script>
+document.getElementById("find").addEventListener("input",function(){
+const terms=this.value.trim().toLowerCase().split(/\s+/)
+let n=0
+for(const group of document.querySelectorAll("section")){
+let matches=0
+for(const row of group.querySelectorAll("article")){
+const value=(group.querySelector("h2").textContent+" "+row.textContent).toLowerCase()
+row.hidden=!terms.every(word=>value.includes(word))
+if(!row.hidden)matches++
+}
+group.hidden=matches===0
+n+=matches
+}
+document.getElementById("counter").textContent=n===0?"No matches. Try a shorter term.":n+(n===1?" workflow":" workflows")
+})
+</script></body></html>

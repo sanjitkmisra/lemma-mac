@@ -10,11 +10,11 @@
 <main id="main">
 <section class="hero">
 <div class="intro">
-<p class="kicker">LaTeX for macOS &nbsp; / &nbsp; 1.8</p>
+<p class="kicker">LaTeX for macOS &nbsp; / &nbsp; 2.0</p>
 <h1>Write mathematics<br>on <em>your Mac.</em></h1>
 <p>Type a proof, speak an equation and see the PDF beside your source. Keep your papers in ordinary LaTeX files, ready for TeXShop or a coauthor.</p>
-<a class="cta" href="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.8/Lemma-1.8.dmg"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Lemma for Mac</a>
-<p class="fine">One download for Apple silicon and Intel · macOS 13+<br>Free · 206 MB · Developer signed · Apple notarized</p>
+<a class="cta" href="https://github.com/sanjitkmisra/lemma-mac/releases/download/v2.0/Lemma-2.0.dmg"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Lemma for Mac</a>
+<p class="fine">One download for Apple silicon and Intel · macOS 13+<br>Free · about 207 MB · Developer signed · Apple notarized</p>
 <p class="setup-link"><a href="#mactex">Do I need MacTeX for my papers?</a></p>
 <a class="watch" href="#start"><span aria-hidden="true">▶</span> Watch the 80-second introduction</a>
 </div>
@@ -24,7 +24,7 @@
 <section id="start" class="pair">
 <div><p class="kicker">01 &nbsp; / &nbsp; Getting started</p><h2>Your first paper</h2>
 <ol class="steps">
-<li><b>Open Lemma-1.8.dmg in Downloads.</b> Drag the Lemma icon onto the Applications folder. Open Lemma from Applications.</li>
+<li><b>Open Lemma-2.0.dmg in Downloads.</b> Drag the Lemma icon onto the Applications folder. Open Lemma from Applications.</li>
 <li><b>Keep Lemma in the Dock.</b> Hold the Control key and click Lemma’s icon in the row of apps on your screen. Choose <strong>Options → Keep in Dock</strong>. The icon will stay there after you quit.</li>
 <li><b>Choose Start Writing.</b> Change a word in the sample. Click Refresh to see the PDF. Press <kbd>⌘S</kbd> to save your editable paper.</li>
 </ol>
@@ -53,33 +53,40 @@
 <div><p class="kicker">02 &nbsp; / &nbsp; Speak Math</p><h2>Say it as you would<br>at the blackboard.</h2>
 <p>Place the cursor in the source. Press <kbd>⌘D</kbd>, click Record and wait for “Listening.” Try one expression at a time.</p>
 <blockquote>“The integral from zero to one of x squared d x.”<span><math display="block" aria-label="integral from zero to one of x squared d x"><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><msup><mi>x</mi><mn>2</mn></msup><mspace width=".2em"/><mi>d</mi><mi>x</mi></math></span></blockquote>
-<p>Click Stop. Check every sign and index, edit the draft and choose <b>Insert &amp; Typeset</b>. You can also type the words. Turn on <b>Learn my corrections</b> to reuse approved corrections on this Mac.</p></div>
+<p>Click Stop. Check every sign and index, edit the draft and choose <b>Insert &amp; Typeset</b>. You can also type the words. Turn on <b>Learn my corrections</b> to reuse approved corrections on this Mac.</p><p>For a command you use often, give it a spoken name with <kbd>⌘K</kbd> → Command → Speak As. Then say “macro” followed by that name. <a href="guide.html#navigate">Try a worked example</a>.</p></div>
 </section>
+<section class="pair"><div><p class="kicker">Working with coauthors</p><h2>Read two drafts side by side.</h2><p>Open your paper, choose <b>Review → Compare with Another File</b> and pick the copy your coauthor sent. Tick the changes you want to keep. You can undo the group with <kbd>⌘Z</kbd>.</p><p><a href="guide.html#review">Read the illustrated steps →</a></p><p><a href="review-example.zip" download>Download two practice drafts</a></p><p class="fine">Expand the ZIP and open Original.tex. Compare it with Revised.tex. Try keeping just the new title.</p></div><div><a href="guide.html#review"><img src="review.png" width="1560" height="1024" loading="lazy" style="width:100%;height:auto;border-radius:14px;box-shadow:0 8px 25px #193a3019" alt="Two draft passages side by side with boxes to choose each edit"></a></div></section>
 <section id="compare"><p class="kicker">03 &nbsp; / &nbsp; Choosing your tools</p><h2>Which editor fits your paper?</h2>
 <p class="lead">MacTeX is a distribution that includes TeX Live and TeXShop. Lemma can work alongside both. Keep TeXShop for its complete scripting environment and specialized engines.</p>
 <div class="table" tabindex="0" role="region" aria-label="Editor comparison, scroll horizontally if needed"><table>
-<thead><tr><th scope="col">Workflow</th><th scope="col">Lemma 1.8</th><th scope="col"><a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop + MacTeX ↗</a></th><th scope="col"><a href="https://www.texstudio.org/">TeXstudio ↗</a></th><th scope="col"><a href="https://www.overleaf.com/learn/how-to/Downloading_a_project">Overleaf ↗</a></th></tr></thead>
+<thead><tr><th scope="col">Workflow</th><th scope="col">Lemma 2.0</th><th scope="col"><a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop + MacTeX ↗</a></th><th scope="col"><a href="https://www.texstudio.org/">TeXstudio ↗</a></th><th scope="col"><a href="https://docs.overleaf.com/managing-projects-and-files/downloading-a-project">Overleaf ↗</a></th></tr></thead>
 <tbody>
 <tr><th scope="row">Where you write</th><td>Local Mac files</td><td>Local Mac files</td><td>Local files on Mac, Linux or Windows</td><td>Shared browser project with source export</td></tr>
 <tr><th scope="row">Typesetting</th><td>Bundled Tectonic or installed TeX Live</td><td>Full TeX Live distribution</td><td>Separate TeX distribution</td><td>Hosted compiler</td></tr>
 <tr><th scope="row">PDF and source</th><td>Split or separate preview, SyncTeX, Auto and Refresh</td><td>Native preview and SyncTeX</td><td>Integrated PDF viewer and synchronization</td><td>Browser preview and source navigation</td></tr>
-<tr><th scope="row">Research projects</th><td>Root files, BibTeX, Biber and indexes with MacTeX</td><td>Native engines, scripts and macros</td><td>Configurable build commands and macros</td><td>Coauthor editing and shared project files</td></tr>
+<tr><th scope="row">Research projects</th><td>Paper Navigator, BibTeX, Biber, indexes and latexmk with MacTeX</td><td>Native engines, scripts and macros</td><td>Configurable build commands and macros</td><td>Coauthor editing and shared project files</td></tr>
+<tr><th scope="row">Coauthor review</th><td>Compare drafts and local Git revisions, share comments by folder</td><td>Exchange source files</td><td>Exchange source files</td><td>Live edits, comments and <a href="https://docs.overleaf.com/collaborating/track-changes">tracked changes on eligible plans</a></td></tr>
 <tr><th scope="row">Especially useful for</th><td>Reviewing spoken formulas and working offline</td><td>Established TeXShop workflows</td><td>Cross-platform desktop editing</td><td>Live collaboration</td></tr>
-</tbody></table></div>
-<p class="fine">Read about <a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop</a>, <a href="https://www.texstudio.org/">TeXstudio</a> and <a href="https://www.overleaf.com/learn/how-to/Downloading_a_project">Overleaf</a>. Lemma is an independent project. It does not provide live coediting or reproduce every TeXShop preference.</p>
+</tbody></table></div><p><a href="workflows.html">Explore all 36 workflows with Lemma and Overleaf →</a></p>
+<p class="fine">Read about <a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop</a>, <a href="https://www.texstudio.org/">TeXstudio</a> and <a href="https://docs.overleaf.com/managing-projects-and-files/downloading-a-project">Overleaf</a>. Lemma is an independent project. It does not provide live coediting or reproduce every TeXShop preference.</p>
 </section>
 <section id="move" class="pair"><div><p class="kicker">04 &nbsp; / &nbsp; Migration</p><h2>Keep your project intact.</h2><p>Start with a copy of the whole folder. Keep the main file, chapters, figures, local styles and bibliography together. Compare the new PDF with a known good copy before changing your usual workflow.</p>
 <p><a href="example.zip">Download a sample project</a> &nbsp;·&nbsp; <a href="example.pdf">Read its PDF</a></p></div>
 <div>
 <details open><summary>I use TeXShop</summary><p>You can keep writing there. Launch Lemma once, click an empty insertion point in the TeXShop source and choose <b>TeXShop → Services → Insert Math with Lemma</b>. Find Citation with Lemma works from the same menu. If a service is missing, copy from Lemma and paste into TeXShop.</p></details>
 <details><summary>I need MacTeX or TeXShop</summary><p>Follow the <a href="#mactex">MacTeX setup instructions</a>. After installing, open TeX Live Utility to update packages, especially Biber and BibLaTeX together.</p></details>
-<details><summary>I have an Overleaf or TeXstudio project</summary><p>Download the source ZIP from Overleaf and expand it in Finder, or copy your existing project directory. Open the main UTF-8 .tex file with <kbd>⌘O</kbd>. Choose the same engine under Typeset, then press <kbd>⌘T</kbd>. Recheck references, fonts and line breaks. Changes to your copy stay local.</p></details>
-<details><summary>I use custom macros or engines</summary><p>Open Macros → TeXShop Text Macros for literal inserts. For a reviewed executable script, use Typeset → Run Custom Engine Once. Keep AppleScript macros and unusual workflows in TeXShop. Only run scripts and typeset files you trust. Avoid editing one file in both apps at once.</p></details>
+<details><summary>I work with coauthors in Overleaf</summary><p>Keep using Overleaf for shared editing and comments. Lemma works with local copies. You can move a project between them using a ZIP file. For a paper already shared online, use Review → Open Overleaf Project to remember its browser address. Changes stay in the copy you edit.</p><ol><li>In Overleaf, <a href="https://docs.overleaf.com/managing-projects-and-files/downloading-a-project">download the project source ZIP</a> and the PDF separately. Keep the original project for its comments, tracked changes and <a href="https://docs.overleaf.com/writing-and-editing/history-and-versioning">history</a>.</li>
+<li>Double-click the ZIP in Finder. Save the entire folder in Documents. Keep a dated copy before you edit. In Lemma press <kbd>⌘O</kbd> and open the main .tex file, often main.tex.</li>
+<li>Use the same compiler as the original project. Press <kbd>⌘T</kbd>. Compare the PDF with the original, especially the equations, bibliography and figures. Package and font versions can affect page breaks.</li>
+<li>Agree with your coauthors on which copy to edit. In Lemma choose <b>File → Export Project ZIP</b>. Check the file list, remove private material, and make sure your chapters, figures, bibliography and styles appear. Save the ZIP and test an expanded copy in another folder. Use <a href="https://docs.overleaf.com/managing-projects-and-files/uploading-a-project">New Project → Upload Project</a> in Overleaf. This creates a separate copy. It will not merge anyone’s edits.</li></ol></details>
+<details><summary>I have a TeXstudio project</summary><p>Copy your existing project directory. Open the main UTF-8 .tex file with <kbd>⌘O</kbd>. Choose the same engine under Typeset, then press <kbd>⌘T</kbd>. Recheck references, fonts and line breaks. Changes to your copy stay local.</p></details>
+<details><summary>I use custom macros or engines</summary><p>Open Macros → TeXShop Text Macros for literal inserts. Look for installed scripts in Typeset → TeXShop Engines. Only run scripts you trust. Keep AppleScript macros and unusual workflows in TeXShop. Only run scripts and typeset files you trust. Avoid editing one file in both apps at once.</p></details>
 </div></section>
 <section id="inside"><p class="kicker">05 &nbsp; / &nbsp; Under the hood</p><h2>From source to typeset page</h2>
 <div class="thirds"><div><h3>Source</h3><p>Lemma is a native Swift Mac app. Your UTF-8 .tex file remains editable in another editor. In a chapter, <code>% !TEX root = ../main.tex</code> points to the main document.</p></div>
 <div><h3>Compilation</h3><p>Lemma builds a working copy in a temporary folder. Automatic reads supported engine directives, then prefers installed pdfLaTeX. The bundled Tectonic engine covers common math packages. Use MacTeX for broader coverage.</p></div>
 <div><h3>Preview</h3><p>PDFKit displays the result. SyncTeX records positions between source lines and output pages. Command-click a line or its PDF counterpart to jump between them. Macros may give approximate positions.</p></div></div>
+<details open><summary>Finding a label, citation or warning</summary><p>After typesetting, press <kbd>⌘K</kbd> for Paper Navigator. Search the project, jump to a section or insert a reference. Choose Issues to review warnings and duplicate keys. <a href="guide.html#navigate">See the steps</a>.</p></details>
 <div class="pair cites"><div><h3>From reference to citation</h3><p>Choose Source → Find Citation. Open a local .bib file or search Crossref by title, author or DOI. Review the record, add it to your bibliography if needed and insert the citation. Typeset again to check the reference.</p></div>
 <a href="citation.webp"><img src="citation.webp" loading="lazy" alt="TeXShop citation service showing a local bibliography result and BibTeX record"></a></div>
 <details><summary>When is the internet used?</summary><p>Local editing, bundled examples and supported on-device recognition work offline. Crossref receives the search query when you choose Search Crossref. Optional AI requests send the indicated text to your selected provider when you click Send. API keys are stored in macOS Keychain and provider fees may apply. Avoid sending confidential work.</p><p>Updates contact GitHub. MacTeX setup contacts a package mirror when you request a download. External engines and scripts can have their own network behavior.</p></details>
