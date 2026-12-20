@@ -1,0 +1,3 @@
+CommandCompletion.txt is the unmodified default completion dictionary from TeXShop 5.57.
+TeXShop copyright 2001–2025 Richard Koch and contributors.
+Official distribution and corresponding source from https://pages.uoregon.edu/koch/texshop/obtaining.html

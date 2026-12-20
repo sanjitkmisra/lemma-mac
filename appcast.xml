@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+<title>Lemma for Mac</title>
+<sparkle:bundleIdentifier>com.sanjitmisra.Lemma</sparkle:bundleIdentifier>
+<item>
+<title>Lemma 1.7</title>
+<sparkle:version>10</sparkle:version>
+<sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description>Refresh your PDF with ⌘R, preview spoken mathematics and check for signed updates. Getting Started detects TeX Live and offers a verified MacTeX download when needed. Save your work before installing.</description>
+<enclosure url="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.7/Lemma-1.7.dmg" sparkle:edSignature="oJZHxlmLzD8uF30irE59yTAAqeqH/aF9NdVx19rM0u5jJCAPoqFBwu/sGl1xkVHTUCTF9iDUhBFsrm6mqum2Dg==" length="206363946" type="application/octet-stream"></enclosure>
+</item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: ULf1BBWvBCX2QvEW0QNVdd4zjpMBzsZK77QyQg001A968ZvjVNzpyOUtoxvTgdF3k9bxJw//xLXUmG1hKSpxDA==
+length: 1216
+-->
