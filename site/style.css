@@ -72,3 +72,11 @@ footer .brand{margin-right:auto}
 @media(max-width:560px){.brand{font-size:31px}.brand img{width:41px}.small{padding:6px 12px}.hero{padding-top:44px}.cta{font-size:17px;padding:15px 18px}.band>div{display:grid;padding:26px 0}.fine,figcaption{font-size:14px}.watch{font-size:15px}figcaption{display:block}figcaption span{display:none}nav>div{justify-content:flex-start}nav a{font-size:15px}.cites{padding:21px;margin:24px 0 40px}h2{font-size:40px}.table{overflow:visible}table,tbody,td,tr,th{display:block;width:100%;min-width:0}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr{margin:0 0 32px}td,th{padding:11px 12px}th:first-child{width:100%;font-size:20px}td:before{display:block;font-weight:650;color:var(--teal)}td:nth-child(2):before{content:"Lemma 1.7"}td:nth-child(3):before{content:"TeXShop + MacTeX"}td:nth-child(4):before{content:"TeXstudio"}td:nth-child(5):before{content:"Overleaf"}footer>div{display:grid}}
 @media print{header,footer,.watch,video,.cta{display:none}main>section{padding:10px 0}body{font-size:12pt}details>*{display:block}}
 @media(max-width:560px){nav>div a:last-child{display:none}nav>div{justify-content:space-between;gap:8px}nav>div a{font-size:clamp(13px,3.8vw,16px)}}
+
+.setup-link{font-size:16px;margin:14px 0 0}
+.hero .watch{margin-top:12px}
+.research-box{padding:clamp(22px,3vw,42px);border:1px solid #c0d8cc;background:#eaf3ed;border-radius:18px}
+.research-box details{padding-bottom:0}
+.size-note{font-size:16px;color:#365350}
+.research .kicker{letter-spacing:.13em}
+@media(max-width:880px){.research{gap:14px}}

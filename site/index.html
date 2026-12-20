@@ -10,25 +10,43 @@
 <main id="main">
 <section class="hero">
 <div class="intro">
-<p class="kicker">LaTeX for macOS &nbsp; / &nbsp; 1.7</p>
+<p class="kicker">LaTeX for macOS &nbsp; / &nbsp; 1.8</p>
 <h1>Write mathematics<br>on <em>your Mac.</em></h1>
 <p>Type a proof, speak an equation and see the PDF beside your source. Keep your papers in ordinary LaTeX files, ready for TeXShop or a coauthor.</p>
-<a class="cta" href="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.7/Lemma-1.7.dmg"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Lemma for Mac</a>
-<p class="fine">Free · 206 MB · macOS 13+ · Apple silicon and Intel<br>Developer ID signed and notarized by Apple</p>
-<a class="watch" href="#start"><span aria-hidden="true">▶</span> Watch the 64-second introduction</a>
+<a class="cta" href="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.8/Lemma-1.8.dmg"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download Lemma for Mac</a>
+<p class="fine">One download for Apple silicon and Intel · macOS 13+<br>Free · 206 MB · Developer signed · Apple notarized</p>
+<p class="setup-link"><a href="#mactex">Do I need MacTeX for my papers?</a></p>
+<a class="watch" href="#start"><span aria-hidden="true">▶</span> Watch the 80-second introduction</a>
 </div>
 <figure class="desk"><a href="editor.webp" aria-label="Enlarge the Lemma editor screenshot"><img fetchpriority="high" width="2560" height="1644" src="editor.webp" alt="Lemma typesetting a Lie algebra proof, with LaTeX source on the left and the PDF on the right"></a><figcaption>Sample paper &nbsp; · &nbsp; The Lie Algebra 𝔰𝔩₂ <span>Enlarge ↗</span></figcaption></figure>
 </section>
-<div class="band"><div><p><strong>Ready offline</strong>Compiler and samples included</p><p><strong>Already use MacTeX?</strong>Lemma finds your installed engines</p><p><strong>No account required</strong>Voice and AI are optional</p></div></div>
+<div class="band"><div><p><strong>Ready offline</strong>Compiler and samples included</p><p><strong>Already use MacTeX?</strong>Lemma checks what’s installed</p><p><strong>No account required</strong>Voice and AI are optional</p></div></div>
 <section id="start" class="pair">
 <div><p class="kicker">01 &nbsp; / &nbsp; Getting started</p><h2>Your first paper</h2>
-<ol class="steps"><li><b>Drag Lemma into Applications.</b> Open it there and choose Start Writing. Leave MacTeX setup for later if you want to try the sample first.</li>
-<li><b>Change a word.</b> With Auto checked, the PDF updates after you pause. You can also click Refresh or press <kbd>⌘T</kbd> to typeset.</li>
-<li><b>Save your source with <kbd>⌘S</kbd>.</b> Choose Export PDF for a reading copy. Find new papers under File → Show Local Papers if you used the suggested folder.</li></ol>
+<ol class="steps">
+<li><b>Open Lemma-1.8.dmg in Downloads.</b> Drag the Lemma icon onto the Applications folder. Open Lemma from Applications.</li>
+<li><b>Keep Lemma in the Dock.</b> Hold the Control key and click Lemma’s icon in the row of apps on your screen. Choose <strong>Options → Keep in Dock</strong>. The icon will stay there after you quit.</li>
+<li><b>Choose Start Writing.</b> Change a word in the sample. Click Refresh to see the PDF. Press <kbd>⌘S</kbd> to save your editable paper.</li>
+</ol>
 <a href="guide.html">Open the illustrated guide →</a></div>
 <div><video controls playsinline preload="metadata" poster="poster.webp" width="1920" height="1080" aria-label="Your first paper in Lemma, silent video with instructions on screen"><source src="first-paper.mp4" type="video/mp4"><a href="first-paper.mp4">Watch the introduction</a></video>
 <p class="fine">A silent walkthrough with large captions. Pause at any step.</p>
-<details><summary>Read the video instructions</summary><p>Open the sample, edit the source and use Refresh or <kbd>⌘R</kbd>. Place the cursor in your paper and press <kbd>⌘D</kbd>. Click Record and say “the bracket of h and e equals two e.” Click Stop, review the equation and choose Insert &amp; Typeset. For references use Source → Find Citation. Save your .tex file and export a PDF. Press <kbd>⌘O</kbd> to open another paper. MacTeX → Set Up MacTeX offers more packages and TeXShop.</p></details></div>
+<details><summary>Read the video instructions</summary><p>Drag Lemma to Applications and open it there. Control-click its Dock icon and choose Options → Keep in Dock. Choose Start Writing. Open the sample, edit the source and use Refresh or <kbd>⌘R</kbd>. Place the cursor in your paper and press <kbd>⌘D</kbd>. Click Record and say “the bracket of h and e equals two e.” Click Stop, review the equation and choose Insert &amp; Typeset. For references use Source → Find Citation. Save your .tex file and export a PDF. Press <kbd>⌘O</kbd> to open another paper. For journal packages, extra fonts, Biber or the original TeXShop, choose MacTeX → Set Up MacTeX. If Lemma already found your tools, skip the download.</p></details></div>
+</section>
+<section id="mactex" class="pair research">
+<div>
+<p class="kicker">Research papers &nbsp; / &nbsp; Optional setup</p>
+<h2>Do I need MacTeX?</h2>
+<p><strong>Try your paper in Lemma first.</strong> If your PDF looks right and the references are complete, you can keep working. The sample and many everyday papers work offline with Lemma alone.</p>
+<p><strong>MacTeX is useful when a journal template needs extra packages or fonts, your references rely on Biber, or you want to work in TeXShop again.</strong> It includes the full TeX Live distribution and the original TeXShop editor.</p>
+</div>
+<div class="research-box">
+<h3>Check your Mac first</h3>
+<p>In Lemma, choose <b>MacTeX → Set Up MacTeX</b>. If you see “Your research tools are ready,” skip the download.</p>
+<p>If you need it, click <b>Download MacTeX 2026</b> in Lemma. After verification, click <b>Open Installer</b>, follow the prompts and reopen Lemma.</p>
+<p class="size-note">The same 6.9 GB installer works on Intel and Apple silicon. Allow about 18 GB of free space. Installation requires administrator approval.</p>
+<details><summary>Prefer to download MacTeX in your browser?</summary><p><a href="https://mirrors.mit.edu/CTAN/systems/mac/mactex/mactex-20260324.pkg">Download MacTeX 2026 for Mac (6.9 GB)</a> from MIT’s mirror. Open the package in Downloads. Use this option only if you haven’t downloaded it in Lemma.</p><a href="https://tug.org/mactex/mactex-download.html">Official MacTeX information ↗</a></details>
+</div>
 </section>
 <section id="voice" class="pair">
 <figure class="panel"><a href="voice.webp"><img loading="lazy" src="voice.webp" alt="Speak Math proposes the bracket of h and e equals two e for review." width="1460" height="962"></a></figure>
@@ -40,7 +58,7 @@
 <section id="compare"><p class="kicker">03 &nbsp; / &nbsp; Choosing your tools</p><h2>Which editor fits your paper?</h2>
 <p class="lead">MacTeX is a distribution that includes TeX Live and TeXShop. Lemma can work alongside both. Keep TeXShop for its complete scripting environment and specialized engines.</p>
 <div class="table" tabindex="0" role="region" aria-label="Editor comparison, scroll horizontally if needed"><table>
-<thead><tr><th scope="col">Workflow</th><th scope="col">Lemma 1.7</th><th scope="col"><a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop + MacTeX ↗</a></th><th scope="col"><a href="https://www.texstudio.org/">TeXstudio ↗</a></th><th scope="col"><a href="https://www.overleaf.com/learn/how-to/Downloading_a_project">Overleaf ↗</a></th></tr></thead>
+<thead><tr><th scope="col">Workflow</th><th scope="col">Lemma 1.8</th><th scope="col"><a href="https://pages.uoregon.edu/koch/texshop/obtaining.html">TeXShop + MacTeX ↗</a></th><th scope="col"><a href="https://www.texstudio.org/">TeXstudio ↗</a></th><th scope="col"><a href="https://www.overleaf.com/learn/how-to/Downloading_a_project">Overleaf ↗</a></th></tr></thead>
 <tbody>
 <tr><th scope="row">Where you write</th><td>Local Mac files</td><td>Local Mac files</td><td>Local files on Mac, Linux or Windows</td><td>Shared browser project with source export</td></tr>
 <tr><th scope="row">Typesetting</th><td>Bundled Tectonic or installed TeX Live</td><td>Full TeX Live distribution</td><td>Separate TeX distribution</td><td>Hosted compiler</td></tr>
@@ -54,7 +72,7 @@
 <p><a href="example.zip">Download a sample project</a> &nbsp;·&nbsp; <a href="example.pdf">Read its PDF</a></p></div>
 <div>
 <details open><summary>I use TeXShop</summary><p>You can keep writing there. Launch Lemma once, click an empty insertion point in the TeXShop source and choose <b>TeXShop → Services → Insert Math with Lemma</b>. Find Citation with Lemma works from the same menu. If a service is missing, copy from Lemma and paste into TeXShop.</p></details>
-<details><summary>I need MacTeX or TeXShop</summary><p>Choose <b>MacTeX → Set Up MacTeX</b>. If needed, start the 6.9 GB download and wait for verification. Open Installer, approve the macOS prompts and relaunch Lemma. Allow about 18 GB free. Update Biber and BibLaTeX together in TeX Live Utility.</p><p>Browser alternative · <a href="https://mirrors.mit.edu/CTAN/systems/mac/mactex/mactex-20260324.pkg">MacTeX 2026 installer</a> or the <a href="https://tug.org/mactex/mactex-download.html">official download page</a>.</p></details>
+<details><summary>I need MacTeX or TeXShop</summary><p>Follow the <a href="#mactex">MacTeX setup instructions</a>. After installing, open TeX Live Utility to update packages, especially Biber and BibLaTeX together.</p></details>
 <details><summary>I have an Overleaf or TeXstudio project</summary><p>Download the source ZIP from Overleaf and expand it in Finder, or copy your existing project directory. Open the main UTF-8 .tex file with <kbd>⌘O</kbd>. Choose the same engine under Typeset, then press <kbd>⌘T</kbd>. Recheck references, fonts and line breaks. Changes to your copy stay local.</p></details>
 <details><summary>I use custom macros or engines</summary><p>Open Macros → TeXShop Text Macros for literal inserts. For a reviewed executable script, use Typeset → Run Custom Engine Once. Keep AppleScript macros and unusual workflows in TeXShop. Only run scripts and typeset files you trust. Avoid editing one file in both apps at once.</p></details>
 </div></section>

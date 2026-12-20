@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>Lemma for Mac</title>
 <sparkle:bundleIdentifier>com.sanjitmisra.Lemma</sparkle:bundleIdentifier>
 <item>
-<title>Lemma 1.7</title>
-<sparkle:version>10</sparkle:version>
-<sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+<title>Lemma 1.8</title>
+<sparkle:version>11</sparkle:version>
+<sparkle:shortVersionString>1.8</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description>Refresh your PDF with ⌘R, preview spoken mathematics and check for signed updates. Getting Started detects TeX Live and offers a verified MacTeX download when needed. Save your work before installing.</description>
-<enclosure url="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.7/Lemma-1.7.dmg" sparkle:edSignature="oJZHxlmLzD8uF30irE59yTAAqeqH/aF9NdVx19rM0u5jJCAPoqFBwu/sGl1xkVHTUCTF9iDUhBFsrm6mqum2Dg==" length="206363946" type="application/octet-stream"></enclosure>
+<description>Getting Started now shows how to keep Lemma in the Dock. It checks for TeX Live, TeXShop and Biber and explains when MacTeX helps with journal templates, fonts and bibliographies. One download works on both Apple silicon and Intel Macs. Save your papers before updating.</description>
+<enclosure url="https://github.com/sanjitkmisra/lemma-mac/releases/download/v1.8/Lemma-1.8.dmg" sparkle:edSignature="lAJD3mAT+ocwB+X4AuBrwTgLouj3pMDHGjVtdsy7X3w31vhxY1gRAhtYa/NzVmYvglLe9wmmQD7vTeG1uedPAw==" length="206578473" type="application/octet-stream"></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ULf1BBWvBCX2QvEW0QNVdd4zjpMBzsZK77QyQg001A968ZvjVNzpyOUtoxvTgdF3k9bxJw//xLXUmG1hKSpxDA==
-length: 1216
+edSignature: Vt8w4fHe6cSR6w/Zzb0IG+ycqpy6oGLdmLn5MRQy1xjJ88IebDmASExm22cIVmb2q6ma2S7AiF/w36wLyW6hBA==
+length: 1284
 -->
