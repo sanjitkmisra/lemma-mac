@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>Lemma for Mac</title>
 <sparkle:bundleIdentifier>com.sanjitmisra.Lemma</sparkle:bundleIdentifier>
 <item>
-<title>Lemma 2.0</title>
-<sparkle:version>13</sparkle:version>
-<sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+<title>Lemma 2.1</title>
+<sparkle:version>14</sparkle:version>
+<sparkle:shortVersionString>2.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description>Save your papers before updating. Use the new Review menu to compare drafts, choose edits, save named versions and discuss passages in a shared folder. Export a project ZIP after checking the file list. Press ⌘K for Paper Navigator. You can now name spoken commands, search across a typeset project, insert figures, paste tables and choose from 133 math symbols. MacTeX users can run pdfLaTeXmk, XeLaTeXmk and LuaLaTeXmk. Live Overleaf sessions still open in your browser.</description>
-<enclosure url="https://github.com/sanjitkmisra/lemma-mac/releases/download/v2.0/Lemma-2.0.dmg" sparkle:edSignature="bESVf/ZFPaa6ESYbsKkx+g1ReyABldYQYaBE54/QIexHypblWUukqdp8DJKr6CDo7maxh9o5oCqgHyh8yNGcBA==" length="207230762" type="application/octet-stream"></enclosure>
+<description>Save your papers before updating. In Review → Start Live Draft, invite a trusted coauthor to edit one source file in real time. Keep the session open and choose End &amp; Review to select edits. Guests can join in a browser. Some networks block direct connections. Review → Compare with Version restores earlier passages from automatic local history. Source → Sync References follows a Zotero desktop collection or an exported .bib file. Check exported fields before sharing a project. The new guide walks through each workflow.</description>
+<enclosure url="https://github.com/sanjitkmisra/lemma-mac/releases/download/v2.1/Lemma-2.1.dmg" sparkle:edSignature="JTRoZS8LliesqNUk3tvq0CuPtjw89JeL5J9eYZHFt+MjPaNTIUFavu3AljMPbORnHSWyXpyoKcsNxgwPBgNHBw==" length="207893801" type="application/octet-stream"></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: i1QMWyzW6pCfECrtHvHxQTuAsNIoXzCsm2AtsgC0NNybGeIptngTB22EuSitl8nUnPERHHrcR42eYjuA4b8NCg==
-length: 1488
+edSignature: vSb/OwNJGtJEfOv7GrVL6WLQ3WRSGk6lTC49KjrzIUBAPU3cCFDCVFZyuhS57TbHrlYSETaZROlR0TND3oo0Dw==
+length: 1548
 -->
